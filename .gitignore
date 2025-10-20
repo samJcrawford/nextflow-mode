@@ -4,3 +4,5 @@
 tmp/
 
 *.elc
+/nextflow-mode-pkg.el
+/nextflow-mode-autoloads.el
