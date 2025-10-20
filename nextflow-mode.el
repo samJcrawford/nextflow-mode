@@ -30,7 +30,7 @@
 
 (require 'cl-lib)
 (require 'groovy-mode)
-
+(require 'nextflow-edit-script)
 
 ;;; Customization
 
@@ -296,6 +296,10 @@ Returns an alist of name and position pairs for imenu navigation."
   (set (make-local-variable 'font-lock-defaults)
        (cons nextflow-font-lock-keywords (cdr font-lock-defaults)))
   (set (make-local-variable 'indent-line-function) #'nextflow-indent-line))
+
+(keymap-set nextflow-mode-map
+	    "C-c '"
+	    #'nextflow-edit-script)
 
 ;;;###autoload
 (add-to-list 'auto-mode-alist '("\\.\\(?:nf\\)?patterns\\'" . nextflow-mode))
