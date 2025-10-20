@@ -110,7 +110,7 @@
                                     "set"
                                     "branch"))
                          symbol-end))
-      (nf-operator . ,(rx (group (or "=~" "==~" "!~" 
+      (nf-operator . ,(rx (group (or "=~" "==~" "!~"
                                      "|" "||"
                                      ".&" ".flatten" ".collect"
                                      ".mix" ".dump" ".view"
